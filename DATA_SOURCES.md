@@ -54,6 +54,7 @@ The website uses the verified LinkedIn profile slugs above for profile links. Lu
 - Institutional name and mailing address: https://tcairem.utoronto.ca/contact-us and https://temertymedicine.utoronto.ca/departments-institutes-centres-and-other-units
 - Publication titles, author order, author spellings, venues, stated years and explicit statuses: supplied Publications_Formatted.docx (45 complete entries; items 8 and 11 are TBD). Existing status retained where the source provides no explicit status. An em dash denotes an unspecified year.
 - User-supplied full-resolution figures: Archive.zip, numbered to match the document. Figures 7 and 37 were not supplied; existing visual summaries retained. Figures are linked locally and can be opened full size.
-- Three existing records not listed by title in the supplied document are retained unchanged in content (Foundation models in psychiatry; Evaluating the open-source toxicity detector “Detoxify”; Digital twin evaluation as prompt-prior infrastructure).
+- The three previously retained records not listed in the supplied publication document have been removed at the site owner’s request. The publication page now contains 45 entries.
+- Site owner’s subsequent revisions: both NeurIPS 2026 workshop papers marked Accepted; Brain temporal interference stimulation paper dated 2027; author contribution markers removed and names separated by commas; figure overlay labels removed.
 - New publication themes: 39, 40, 41, 44, 46 Responsible AI & Safety; 42 Agentic & Generative AI; 43, 45, 47 Population Mental Health.
 - Trainee and professional profile URLs provided by site owner; external link availability not independently verified.
