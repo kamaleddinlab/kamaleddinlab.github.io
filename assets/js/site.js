@@ -24,5 +24,6 @@ globe:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18
 };
 document.querySelectorAll('[data-icon]').forEach(el=>{const k=el.dataset.icon;if(ICONS[k]){el.classList.add('icon');el.innerHTML=ICONS[k];}});
 const toggle=document.querySelector('.nav-toggle'), links=document.querySelector('.nav-links');
-if(toggle&&links) toggle.addEventListener('click',()=>links.classList.toggle('open'));
-document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>links?.classList.remove('open')));
+function setNav(open){if(!toggle||!links)return;links.classList.toggle('open',open);toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close navigation':'Open navigation');}
+if(toggle&&links){toggle.addEventListener('click',()=>setNav(!links.classList.contains('open')));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){setNav(false);toggle.focus();}});}
+document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>setNav(false)));
