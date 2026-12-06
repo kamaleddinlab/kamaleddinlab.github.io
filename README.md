@@ -28,11 +28,11 @@ Local profile photos supplied with these updates are now used for Zachary Korte,
 - `research.html` — three research programs and methods
 - `people.html` — current trainees plus supervision history and CV-listed current positions
 - `publications.html` — complete 45-item publication/manuscript record organized into five themes
-- `teaching.html` — teaching record, mentorship, and proposed courses
-- `join.html` — research opportunities, research connections, and collaboration
+- `teaching.html` — teaching record and mentorship
+- `join.html` — trainee mentorship, research connections, and collaboration
 
 ## Visual approach
-The site foregrounds Mohammad Amin Kamaleddin’s research identity while retaining the group branding and original design system. About, Teaching, and Funding & Awards provide additional academic context. The publications page now preserves the full CV record while grouping it by research theme; the people page preserves the CV supervision list and current destinations/statuses.
+The site foregrounds Mohammad Amin Kamaleddin’s research identity while retaining the group branding and original design system. About, Teaching, and Funding & Awards provide additional academic context. The publications page now preserves the 45-entry publication record while grouping it by research theme; the people page preserves the CV supervision list and current destinations/statuses.
 
 
 ## Published figures
